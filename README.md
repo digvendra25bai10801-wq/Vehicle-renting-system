@@ -1,8 +1,6 @@
 # Vehicle-renting-system
 The given program helps user to calculate rent, store information about customer and vehicle more efficiently by taking input of information from user 
 
-# Vehicle Renting System
-
 # Dictionary storing vehicle types, available count, and rent per hour
 vehicles = {
     "Scooter": {"count": 3, "rent": 250},
